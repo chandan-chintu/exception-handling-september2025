@@ -7,6 +7,7 @@ public class MultipleCatchExample {
            int b=10;
            int res =0;
 // added dummy lines
+            //new code
            res=a/b;
             System.out.println("res is : "+res);
             String msg1 = "hi hello";
@@ -20,6 +21,5 @@ public class MultipleCatchExample {
             System.out.println("Exception occurred : "+ e2.getMessage()+"------"+e2.getClass());
         }
         // added dummy lines
-
     }
 }

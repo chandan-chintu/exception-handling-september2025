@@ -8,6 +8,7 @@ public class ThrowExample {
                 System.out.println("a is : "+a);
             }
             // added dummy lines
+            //new code
 
             if(a==20){
                 throw new RuntimeException("a is 20 hence throwing exception!");
